@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Find collaborators, build interdisciplinary teams, and turn engineering ideas into real projects." />
+  <title>ForgeTogether — Build across disciplines</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="ForgeTogether home"><span class="brand-mark">F</span><span>ForgeTogether</span></a>
+    <nav><a href="#discover">Discover</a><a href="#how-it-works">How it works</a><a href="#community">Community</a></nav>
+    <button class="button button-dark" id="open-create-top">Start a project <span>↗</span></button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> ENGINEERING, WITHOUT BOUNDARIES</div>
+        <h1>Different disciplines.<br><em>One direction:</em><br>building what's next.</h1>
+        <p class="hero-sub">A place for students and professional engineers to find collaborators, combine expertise, and take meaningful projects from idea to impact.</p>
+        <div class="hero-actions">
+          <a class="button button-lime" href="#discover">Explore projects <span>→</span></a>
+          <button class="button button-outline" id="open-create-hero">Launch a project</button>
+        </div>
+        <div class="hero-note"><div class="avatar-stack"><i>CE</i><i>CS</i><i>ME</i><i>EE</i></div><span>Built for cross-disciplinary teams</span></div>
+      </div>
+      <div class="hero-art" aria-label="Abstract illustration representing connected engineering disciplines">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="node node-civil"><b>CE</b><small>CIVIL</small></div>
+        <div class="node node-computer"><b>CS</b><small>COMPUTING</small></div>
+        <div class="node node-mech"><b>ME</b><small>MECHANICAL</small></div>
+        <div class="node node-electrical"><b>EE</b><small>ELECTRICAL</small></div>
+        <div class="core"><span>F</span><small>ONE TEAM<br>MORE POSSIBLE</small></div>
+        <div class="art-caption">IDEAS CONNECT HERE <span>✳</span></div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Disciplines"><span>CIVIL</span><b>✳</b><span>COMPUTER SCIENCE</span><b>✳</b><span>MECHANICAL</span><b>✳</b><span>ELECTRICAL</span><b>✳</b><span>BIOTECH</span><b>✳</b><span>DESIGN</span></section>
+
+    <section class="section discover" id="discover">
+      <div class="section-heading">
+        <div><div class="eyebrow">THE COLLABORATION BOARD</div><h2>Find your next <em>build.</em></h2><p>Explore ideas that need more than one kind of engineer.</p></div>
+        <button class="button button-dark" id="open-create-main">＋ Post a project</button>
+      </div>
+      <div class="filters">
+        <label class="search-box"><span>⌕</span><input id="search" type="search" placeholder="Search projects, skills or keywords..." /></label>
+        <select id="discipline-filter" aria-label="Filter by discipline"><option value="">All disciplines</option><option>Civil</option><option>Computer Science</option><option>Mechanical</option><option>Electrical</option><option>Electronics</option><option>Chemical</option><option>Biomedical</option><option>Environmental</option><option>Design</option><option>Other</option></select>
+        <select id="status-filter" aria-label="Filter by project status"><option value="">All stages</option><option>Looking for team</option><option>In progress</option><option>Research</option></select>
+      </div>
+      <div class="results-line"><span id="result-count">Featured opportunities</span><button class="text-button" id="clear-filters">Clear filters ↗</button></div>
+      <div class="project-grid" id="project-grid"></div>
+      <div class="empty-state hidden" id="empty-state"><div>⌁</div><h3>No projects found</h3><p>Try another search or start a project of your own.</p><button class="button button-dark" id="empty-create">Create a project</button></div>
+    </section>
+
+    <section class="how-section" id="how-it-works">
+      <div class="section-heading"><div><div class="eyebrow">FROM INTEREST TO IMPACT</div><h2>Good work is <em>shared work.</em></h2></div><p class="how-intro">The best solutions often happen when different perspectives meet. ForgeTogether makes that first connection easier.</p></div>
+      <div class="steps">
+        <article><span class="step-no">01 / DISCOVER</span><div class="step-icon">⌕</div><h3>Find a problem</h3><p>Browse projects by domain, stage, skills needed, or the problem you want to solve.</p></article>
+        <article><span class="step-no">02 / CONNECT</span><div class="step-icon">↗</div><h3>Bring your expertise</h3><p>Introduce your skills and request to join a team that needs your perspective.</p></article>
+        <article><span class="step-no">03 / BUILD</span><div class="step-icon">⌘</div><h3>Make it happen</h3><p>Define roles, share progress, document decisions, and build something together.</p></article>
+      </div>
+    </section>
+
+    <section class="community" id="community">
+      <div><div class="eyebrow">OPEN TO EVERY ENGINEER</div><h2>Start with what<br>you <em>know.</em></h2><p>Student, researcher, independent builder, or industry professional — your perspective can move a project forward.</p></div>
+      <div class="community-side"><div class="big-plus">＋</div><div><strong>Have a challenge worth solving?</strong><p>Share the problem. Find people who can help you approach it differently.</p><button class="button button-lime" id="open-create-bottom">Bring your idea <span>→</span></button></div></div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">F</span><span>ForgeTogether</span></a><span>Engineering is better when we build together.</span><span>Open collaboration · 2026</span></footer>
+
+  <dialog id="project-dialog">
+    <form id="project-form" method="dialog">
+      <div class="dialog-head"><div><div class="eyebrow">ADD TO THE COLLABORATION BOARD</div><h2>Start a <em>project.</em></h2></div><button type="button" class="close-button" id="close-dialog" aria-label="Close">×</button></div>
+      <p class="form-intro">Describe the problem and the people you need. You can refine the details as the team forms.</p>
+      <div class="form-grid">
+        <label class="field full">Project title<input name="title" required maxlength="80" placeholder="e.g. Low-cost flood monitoring network"></label>
+        <label class="field">Your name<input name="owner" required maxlength="50" placeholder="Name"></label>
+        <label class="field">Your role<select name="audience"><option>Student</option><option>Professional</option><option>Researcher</option><option>Independent builder</option></select></label>
+        <label class="field full">Problem / project description<textarea name="description" required maxlength="500" rows="3" placeholder="What are you trying to solve or create?"></textarea></label>
+        <label class="field">Primary discipline<select name="discipline" required><option value="">Choose one</option><option>Civil</option><option>Computer Science</option><option>Mechanical</option><option>Electrical</option><option>Electronics</option><option>Chemical</option><option>Biomedical</option><option>Environmental</option><option>Design</option><option>Other</option></select></label>
+        <label class="field">Project stage<select name="status"><option>Looking for team</option><option>In progress</option><option>Research</option></select></label>
+        <label class="field full">Skills / disciplines needed<input name="skills" required placeholder="e.g. Python, sensors, civil design (comma separated)"></label>
+        <label class="field full">Contact link (optional)<input name="contact" type="url" placeholder="https://github.com/username or LinkedIn URL"></label>
+      </div>
+      <div class="dialog-actions"><span>Demo mode: projects are saved in this browser.</span><button class="button button-dark" type="submit">Publish project ↗</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="detail-dialog"><div class="detail-content" id="detail-content"></div></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
